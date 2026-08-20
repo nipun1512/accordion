@@ -1,0 +1,19 @@
+body{
+  margin:0;
+  padding: 0;
+}
+.items{
+  width: 400px;
+  padding:15px;
+  color:black;
+  margin:auto;
+  background-color: rgb(129, 144, 243);
+}
+.items-container{
+  display:flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.plusButton{
+  font-weight: bolder;
+}
